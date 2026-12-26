@@ -1,0 +1,24 @@
+SWYNEX Task 02 — Validation Evidence
+Project: Analyze supplied network logs
+Input: input_practice-data.csv (fictional practice data)
+Validation rule: required columns/values, unique event IDs, severity limited to values observed in the supplied dataset.
+
+T01 — Normal input
+Expected: Accept 24 records and identify 3 distinct assets.
+Observed: Accepted: 24 records; 3 distinct assets.
+Result: PASS
+Evidence: evidence/validation_log.txt — T01; input_practice-data.csv
+
+T02 — Missing or empty input
+Expected: Reject an empty input; do not create an analysis output from it.
+Observed: Rejected: input is empty or missing.
+Result: PASS
+Evidence: evidence/validation_log.txt — T02; empty test dataset
+
+T03 — Constraint violation
+Expected: Reject a severity value outside the observed source categories low, medium, high.
+Observed: Rejected: severity outside observed source values (low, medium, high): urgent.
+Result: PASS
+Evidence: evidence/validation_log.txt — T03; controlled test row with severity=urgent
+
+Note: Triage labels are screening outcomes based on supplied fields, not proof of malicious or benign activity.

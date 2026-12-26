@@ -1,0 +1,4 @@
+asset_id,task01_baseline_event_count,task02_alert_count,high_severity_count,medium_severity_count,low_severity_count,decision_allow_count,decision_deny_count,decision_review_count,high_priority_investigation_count,analyst_review_required_count,potential_false_positive_candidate_count,monitor_retain_count,owner
+LAB-01,8,8,3,3,2,1,2,5,3,3,0,2,Not provided in source data
+LAB-02,10,10,4,0,6,5,1,4,4,2,3,1,Not provided in source data
+LAB-03,6,6,3,1,2,1,2,3,3,1,0,2,Not provided in source data

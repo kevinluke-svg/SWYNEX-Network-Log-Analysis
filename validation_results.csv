@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 records and identify 3 distinct assets.,Accepted: 24 records; 3 distinct assets.,PASS,evidence/validation_log.txt — T01; input_practice-data.csv
+T02,Missing or empty input,Reject an empty input; do not create an analysis output from it.,Rejected: input is empty or missing.,PASS,evidence/validation_log.txt — T02; empty test dataset
+T03,Constraint violation,"Reject a severity value outside the observed source categories low, medium, high.","Rejected: severity outside observed source values (low, medium, high): urgent.",PASS,evidence/validation_log.txt — T03; controlled test row with severity=urgent

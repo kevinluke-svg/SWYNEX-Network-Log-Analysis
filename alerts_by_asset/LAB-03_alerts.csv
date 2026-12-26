@@ -1,0 +1,7 @@
+event_id,asset,service,severity,event_type,decision,triage_status,false_positive_assessment,triage_priority,analysis_reason
+EVENT-0005,LAB-03,Repair,high,login,deny,High-priority investigation,Not confirmed; investigate,High,High severity in the supplied record. Investigate before dismissing; the decision field does not override severity.
+EVENT-0006,LAB-03,Installation,low,configuration_change,review,Analyst review required,Undetermined,Medium,"The supplied decision is review. The dataset does not provide an investigation outcome, so the alert remains unresolved."
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,Monitor / retain,Not established from supplied fields,Routine,The supplied fields do not establish benign activity or a false positive. Retain the record; use additional context if available.
+EVENT-0008,LAB-03,Installation,high,configuration_change,review,High-priority investigation,Not confirmed; investigate,High,High severity in the supplied record. Investigate before dismissing; the decision field does not override severity.
+EVENT-0011,LAB-03,Repair,low,access_denied,deny,Monitor / retain,Not established from supplied fields,Routine,The supplied fields do not establish benign activity or a false positive. Retain the record; use additional context if available.
+EVENT-0012,LAB-03,Repair,high,configuration_change,review,High-priority investigation,Not confirmed; investigate,High,High severity in the supplied record. Investigate before dismissing; the decision field does not override severity.
